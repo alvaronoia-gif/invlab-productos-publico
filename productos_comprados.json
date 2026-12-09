@@ -1,6 +1,6 @@
 {
   "format": "invlab-productos/1",
-  "generated_at_utc": "2026-12-08T19:09:01.000Z",
+  "generated_at_utc": "2026-12-09T21:49:31.000Z",
   "status": "OK",
   "products": [
     {
@@ -30,6 +30,10 @@
     {
       "name": "iShares MSCI World Small Cap UCITS ETF USD (Acc)",
       "isin": "IE00BF4RFH31"
+    },
+    {
+      "name": "Sanofi",
+      "isin": "FR0000120578"
     },
     {
       "name": "TotalEnergies",
